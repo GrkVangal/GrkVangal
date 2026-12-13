@@ -32,7 +32,7 @@ Here are some of the projects I've been working on:
 **Python**
 - Data Analytics – Experimenting with Python, databases and data reporting.
 
-##Currently working on
+## Currently working on
 
 - Improving my Java and OOP knowledge.
 - Learning more about JDBC and database connections.
@@ -40,7 +40,7 @@ Here are some of the projects I've been working on:
 - Improving my SQL skills.
 - Building better and more organized projects.
 
-##My goal
+## My goal
 
 My goal is to become a Java Backend Developer, gain experience through an internship and keep improving as a developer.
 
