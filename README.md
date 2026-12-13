@@ -1,4 +1,4 @@
-# Hi! I'm Athanasios B (GrkVangal)
+# Hi! I'm Athanasios Bimpikas (GrkVangal)
 
  I'm a Software Development student in Greece.
 
