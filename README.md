@@ -45,7 +45,3 @@ Here are some of the projects I've been working on:
 My goal is to become a Java Backend Developer, gain experience through an internship and keep improving as a developer.
 
 I'm always open to learning new things, trying new technologies and working on interesting projects.
-
-Thanks for visiting my profile! 😊
-
-
