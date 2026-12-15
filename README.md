@@ -11,7 +11,6 @@ I mainly focus on **Java Development** and **SQL / Databases**, but I also enjoy
 - Java & Object-Oriented Programming
 - Python
 - SQL & Database Management
-- HTML, CSS & JavaScript
 - Linux fundamentals
 - Git & GitHub
 
